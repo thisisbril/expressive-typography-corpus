@@ -170,7 +170,6 @@ These are floors, not model results. A model has to beat them to show any signal
 ```
 python scripts/eval.py --model random
 python scripts/eval.py --model trivial
-python scripts/eval.py --model anthropic --model-name <model id>   # needs ANTHROPIC_API_KEY
 ```
 
 Per-entry predictions are saved to `results/<model>.json`. To score another model, add a class with `localize`, `classify` and `judge` methods to `scripts/eval.py`.
